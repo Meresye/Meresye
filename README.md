@@ -1,18 +1,35 @@
-# 💫 About Me:
-🔭 I’m currently working on  <br>Projects involving web applications, automations, and modern interfaces with smooth animations<br><br>👯 I’m looking to collaborate on  <br>Open-source projects focused on technology, UI/UX, security, and systems<br><br>🤝 I’m looking for help with  <br>Best practices in architecture, performance, and application security<br><br>🌱 I’m currently learning  <br>Information security, systems, web development, and modern UI design<br><br>💬 Ask me about  <br>Technology, web applications, automations, animated interfaces, and system studies<br><br>⚡ Fun fact  <br>I enjoy understanding how things work behind the scenes, not just what appears on the screen
+<!-- SYSTEM BOOT -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:0a0a0a,100:111111&text=SYSTEM%20ONLINE&fontColor=8affc1&fontSize=28&animation=fadeIn"/>
+</p>
 
-
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/meresye) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cloud.undesired994@passmail.net) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=plastic&logo=Playstation&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Meresye&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Meresye&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Meresye&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=700&color=8AFFC1&center=true&vCenter=true&width=620&lines=Booting+environment...;Loading+modules...;Mounting+interfaces...;No+errors+detected"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Meresye&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Meresye&show_icons=true&theme=transparent&hide_border=true&text_color=8affc1&icon_color=8affc1"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meresye&theme=transparent&hide_border=true&ring=8affc1&fire=8affc1&currStreakLabel=8affc1"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+</p>
+
+---
+
+<p align="center">
+  <sub style="color:#666">
+    user@system:~$ status --quiet <br/>
+    environment stable • monitoring enabled • learning mode active
+  </sub>
+</p>
+
+<!-- SYSTEM HALT -->
