@@ -1,42 +1,28 @@
-# ⚡ Meresye
+# meresye
 
-**Software Developer** based in Brazil.  
-*Crafting clean code and intuitive digital experiences.*
-
----
-
-### 🛠️ Toolkit
-`Frontend` &nbsp; &nbsp; • &nbsp; &nbsp; `Backend` &nbsp; &nbsp; • &nbsp; &nbsp; `DevOps`
-
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,go,docker,postgres,aws&theme=light&perline=8" />
+Software Developer focused on building robust and scalable applications.
+I value clean code, performance, and minimalist design.
 
 ---
 
-### 📈 Activity
+### ✦ Primary Stack
+**C#** is my core language, used for architecture and system development.
+
+### ✦ Interests
+I have a particular interest in **Lua** for scripting and lightweight logic, 
+though it remains a secondary tool in my workflow.
+
+---
+
+### ✦ Analysis
 <p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Meresye&theme=react-dark&area=true&hide_border=true&bg_color=0D1117&color=6366f1" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meresye&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999&langs_count=4" height="150" />
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" border="0">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meresye&layout=compact&theme=transparent&text_color=a1a1aa&title_color=ffffff&hide_border=true" />
-    </td>
-    <td width="50%" border="0">
-       <p><strong>Current Focus:</strong></p>
-       <ul>
-         <li>Optimizing cloud workflows</li>
-         <li>Exploring Distributed Systems</li>
-         <li>Contributing to Open Source</li>
-       </ul>
-    </td>
-  </tr>
-</table>
-
 ---
 
-<p align="center">
-  <a href="mailto:seuemail@exemplo.com">Email</a> &nbsp; • &nbsp; 
-  <a href="https://linkedin.com/in/seuusuario">LinkedIn</a> &nbsp; • &nbsp; 
-  <a href="https://twitter.com/seuusuario">Twitter</a>
+<p align="left">
+  <img src="https://img.shields.io/badge/status-focused-101010?style=flat-square&labelColor=101010&color=ffffff" />
+  <img src="https://img.shields.io/badge/main-C%23-101010?style=flat-square&labelColor=101010&color=ffffff" />
+  <img src="https://img.shields.io/badge/interest-Lua-101010?style=flat-square&labelColor=101010&color=ffffff" />
 </p>
