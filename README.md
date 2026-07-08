@@ -1,35 +1,42 @@
-<!-- SYSTEM BOOT -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:0a0a0a,100:111111&text=SYSTEM%20ONLINE&fontColor=8affc1&fontSize=28&animation=fadeIn"/>
+# ⚡ Meresye
+
+**Software Developer** based in Brazil.  
+*Crafting clean code and intuitive digital experiences.*
+
+---
+
+### 🛠️ Toolkit
+`Frontend` &nbsp; &nbsp; • &nbsp; &nbsp; `Backend` &nbsp; &nbsp; • &nbsp; &nbsp; `DevOps`
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,go,docker,postgres,aws&theme=light&perline=8" />
+
+---
+
+### 📈 Activity
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Meresye&theme=react-dark&area=true&hide_border=true&bg_color=0D1117&color=6366f1" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=700&color=8AFFC1&center=true&vCenter=true&width=620&lines=Booting+environment...;Loading+modules...;Mounting+interfaces...;No+errors+detected"/>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" border="0">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meresye&layout=compact&theme=transparent&text_color=a1a1aa&title_color=ffffff&hide_border=true" />
+    </td>
+    <td width="50%" border="0">
+       <p><strong>Current Focus:</strong></p>
+       <ul>
+         <li>Optimizing cloud workflows</li>
+         <li>Exploring Distributed Systems</li>
+         <li>Contributing to Open Source</li>
+       </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Meresye&show_icons=true&theme=transparent&hide_border=true&text_color=8affc1&icon_color=8affc1"/>
+  <a href="mailto:seuemail@exemplo.com">Email</a> &nbsp; • &nbsp; 
+  <a href="https://linkedin.com/in/seuusuario">LinkedIn</a> &nbsp; • &nbsp; 
+  <a href="https://twitter.com/seuusuario">Twitter</a>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Meresye&theme=transparent&hide_border=true&ring=8affc1&fire=8affc1&currStreakLabel=8affc1"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
-
-<p align="center">
-  <sub style="color:#666">
-    user@system:~$ status --quiet <br/>
-    environment stable • monitoring enabled • learning mode active
-  </sub>
-</p>
-
-<!-- SYSTEM HALT -->
